@@ -1,2 +1,2 @@
 # delphiUtils
-A libery allowing utility programs for delphi. Designed for school projects
+A collection of utility programs and procedures for Delphi. These utility programs were aimed at utilities required for my school projects.
